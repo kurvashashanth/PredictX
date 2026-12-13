@@ -48,10 +48,4 @@ PredictX is a machine learning-based predictive maintenance platform designed to
 
 An intelligent predictive maintenance application that analyzes industrial data, identifies potential equipment failures, and supports proactive maintenance decisions.
 
-## 📌 Project Status
 
-🚧 Planned — Development will begin soon.
-
----
-
-**Developed as part of an AI & Data Science Project Portfolio.**
